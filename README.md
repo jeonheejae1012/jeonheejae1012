@@ -71,9 +71,7 @@
 
 <div align="center">
 
-## 🚀 Projects
-
-### 🤝 Team Project
+## 🤝 Team Project
 
 <table>
   <tr>
@@ -106,9 +104,13 @@
   </tr>
 </table>
 
-<br/>
+</div>
 
-### 🚀 Personal Project
+---
+
+<div align="center">
+
+## 🚀 Personal Project
 
 <table>
   <tr>
