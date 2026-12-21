@@ -6,7 +6,7 @@
 
 게임과 인터랙티브 콘텐츠를 만들고 있습니다.
 
-[팀 프로젝트](#-team-project) · [개인 프로젝트](#-personal-project)
+[팀 프로젝트](#-team-project) · [개인 프로젝트](#-personal-project) · [게임 개발 YouTube](https://www.youtube.com/@%EC%A0%84%ED%9D%AC%EC%9E%AC-z4q)
 
 </div>
 
