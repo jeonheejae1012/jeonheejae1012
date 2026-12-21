@@ -14,6 +14,8 @@
 
 ---
 
+<div align="center">
+
 ## 👤 About Me
 
 | 이름 | 관심 분야 | 현재 목표 |
@@ -47,6 +49,14 @@
 
 <br/>
 
+## 🎓 Education
+
+| 기간 | 학교 | 전공 |
+|:--|:--|:--|
+| 2023.03 – 현재 | **국민대학교** | 소프트웨어학부 |
+
+<br/>
+
 ## 💼 Experience
 
 | 상태 | 내용 |
@@ -73,8 +83,6 @@
 
 ## 🛠 Tech Stack
 
-<div align="center">
-
 **GAME ENGINES**<br/>
 <img src="https://img.shields.io/badge/Unity-16C7D9?style=for-the-badge&logo=unity&logoColor=08111F" alt="Unity" />
 <img src="https://img.shields.io/badge/Unreal_Engine-7C5CFF?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
@@ -93,6 +101,8 @@
 </div>
 
 <br/>
+
+<div align="center">
 
 ## 🚀 Projects
 
@@ -194,11 +204,13 @@
   </tr>
 </table>
 
+</div>
+
 <br/>
 
-## 📊 GitHub Activity
-
 <div align="center">
+
+## 📊 GitHub Activity
 
 <img src="https://github-readme-stats.vercel.app/api?username=jeonheejae1012&show_icons=true&hide_border=true&title_color=53D8FB&icon_color=8B7CFF&text_color=C4D3E8&bg_color=00000000" height="165" alt="HEEJAE GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeonheejae1012&layout=compact&hide_border=true&title_color=53D8FB&text_color=C4D3E8&bg_color=00000000" height="165" alt="HEEJAE most used languages" />
