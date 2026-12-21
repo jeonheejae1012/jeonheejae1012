@@ -68,9 +68,13 @@
 
 ### 🎮 ENDLESS
 
+<img src="https://img.shields.io/badge/GAME_JAM-GRAND_PRIZE-B45309?style=flat-square&labelColor=172033" alt="게임잼 대상" />
+
 **끝나지 않는 로딩을 직접 플레이하는 2D·3D 게임**
 
 **[브라우저에서 플레이](https://26igemoimjam.github.io/endless/)** · [플레이 영상](https://youtu.be/hACkBwryoqg?si=xkI9vY0sL39r0Yqa) · [팀 저장소](https://github.com/26IgemoimJAM/endless)
+
+<a href="https://26igemoimjam.github.io/endless/"><img src="https://raw.githubusercontent.com/26IgemoimJAM/endless/main/docs/gameplay-thumbnail.png" width="460" alt="ENDLESS 플레이 장면" /></a>
 
 **기획** 게임잼 주제인 ‘특이점’을 로딩이 완료되는 <strong>100%</strong>로 해석했습니다. 진행률이 99.9%, 99.99%로 올라갈수록 9가 늘어나는 연출로 <strong>‘특이점은 오지 않는다’</strong>를 표현했습니다.
 
@@ -88,6 +92,8 @@
 
 ### 🗺️ L_O_G
 
+<img src="https://img.shields.io/badge/WEB_APP-IN_DEVELOPMENT-0F766E?style=flat-square&labelColor=172033" alt="웹 앱 · 개발 중" />
+
 **둘만의 장소와 기록을 지도에 남기는 커플 아카이브**
 
 함께한 장소에 날짜, 사진, 이야기를 남겨 두 사람이 같은 기록을 다시 찾아볼 수 있는 웹 애플리케이션입니다.
@@ -96,9 +102,13 @@
 
 **기술** <img src="https://img.shields.io/badge/Next.js-08111F?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/TypeScript-1689E8?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-16C7D9?style=flat-square&logo=react&logoColor=08111F" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-53D8FB?style=flat-square&logo=tailwindcss&logoColor=08111F" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Drizzle-8B7CFF?style=flat-square&logo=drizzle&logoColor=white" alt="Drizzle ORM" /> <img src="https://img.shields.io/badge/Cloudflare-F2C14E?style=flat-square&logo=cloudflare&logoColor=08111F" alt="Cloudflare" />
 
-<sub>개발 중 · 소스 비공개</sub>
+<sub>소스 비공개</sub>
+
+---
 
 ### ⚔️ SENTINEL_OF_ECHOES
+
+<img src="https://img.shields.io/badge/PIXEL_ACTION-IN_DEVELOPMENT-6D28D9?style=flat-square&labelColor=172033" alt="픽셀 액션 · 개발 중" />
 
 **얼어붙은 시계태엽 성채를 탐험하는 2D 픽셀 액션 게임**
 
@@ -108,7 +118,7 @@
 
 **기술** <img src="https://img.shields.io/badge/Unity_6-16C7D9?style=flat-square&logo=unity&logoColor=08111F" alt="Unity 6" /> <img src="https://img.shields.io/badge/C%23-7C5CFF?style=flat-square&logo=csharp&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/URP_2D-1689E8?style=flat-square&logo=unity&logoColor=white" alt="Unity URP 2D" />
 
-<sub>개발 중 · 소스 비공개</sub>
+<sub>소스 비공개</sub>
 
 ---
 
