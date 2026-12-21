@@ -147,7 +147,7 @@
 
 | 구분 | 내용 |
 |:--:|:--|
-| 수상 | 앞으로의 도전을 기록할 공간입니다. |
+| 🏆 **대상 (Grand Prize)** | **국민대학교 2026 이게모임 동계 게임잼**<br/>**ENDLESS** · 100%에 닿지 않는 로딩 바 속을 탐험하는 Unity 게임<br/>[플레이 영상](https://youtu.be/xBQ9yzLiGoY) · [GitHub 저장소](https://github.com/26IgemoimJAM/endless) |
 | 자격증 | 앞으로 취득할 자격을 기록할 공간입니다. |
 
 <br/>
