@@ -70,6 +70,26 @@
 
 <br/>
 
+## 🤝 Team Project
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <h2>🎮 ENDLESS</h2>
+      <p><b>🏆 국민대학교 2026 이게모임 동계 게임잼 대상 (Grand Prize)</b></p>
+      <p>90%에서 멈춘 로딩 화면 안으로 들어가 12개의 2D·3D 미니게임을 거치며 100%에 가까워지는 Unity 게임입니다.</p>
+      <p><code>Unity 6</code> <code>C#</code> <code>WebGL</code></p>
+      <p>
+        <a href="https://26igemoimjam.github.io/endless/"><b>브라우저에서 플레이</b></a>
+        · <a href="https://youtu.be/hACkBwryoqg?si=xkI9vY0sL39r0Yqa">플레이 영상</a>
+        · <a href="https://github.com/26IgemoimJAM/endless">팀 저장소</a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 ## 🚀 Personal Project
 
 <table>
