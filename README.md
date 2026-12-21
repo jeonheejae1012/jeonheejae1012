@@ -47,6 +47,30 @@
 
 <br/>
 
+## 💼 Experience
+
+| 상태 | 내용 |
+|:--:|:--|
+| `READY` | 새로운 경험을 쌓으며 채워갈 공간입니다. |
+
+<br/>
+
+## 🏆 Awards
+
+| 구분 | 내용 |
+|:--:|:--|
+| 🏆 **대상 (Grand Prize)** | **ENDLESS**<br/>국민대학교 2026 이게모임 동계 게임잼<br/>[플레이 영상](https://youtu.be/xBQ9yzLiGoY) · [GitHub 저장소](https://github.com/26IgemoimJAM/endless) |
+
+<br/>
+
+## 📜 Certifications
+
+| 구분 | 내용 |
+|:--:|:--|
+| 자격증 | 앞으로 취득할 자격을 기록할 공간입니다. |
+
+<br/>
+
 ## 🛠 Tech Stack
 
 <div align="center">
@@ -70,28 +94,44 @@
 
 <br/>
 
-## 🤝 Team Project
+## 🚀 Projects
+
+### 🤝 Team Project
 
 <table>
   <tr>
     <td width="100%" valign="top">
       <h2>🎮 ENDLESS</h2>
-      <p><b>🏆 국민대학교 2026 이게모임 동계 게임잼 대상 (Grand Prize)</b></p>
+      <p><b>끝나지 않는 로딩을 직접 플레이하는 2D·3D 게임</b></p>
       <p>게임잼 주제 <b>‘특이점’</b>을 로딩이 완료되는 순간인 <b>100%</b>로 해석했습니다. <b>‘특이점은 오지 않는다’</b>는 생각을 끝나지 않는 로딩으로 표현했습니다. 진행할수록 99.9%, 99.99%처럼 소수점 아래에 9가 늘어납니다.</p>
       <p>90%에서 멈춘 모니터를 클릭하면 로딩 바 안으로 들어갑니다. 줄 당기기부터 1인칭 미로 탈출과 협곡 비행까지 12개의 미니게임이 같은 바를 따라 이어집니다. 마지막에는 숫자 9가 화면을 뒤덮고, 다시 처음의 책상 앞에서 로딩이 시작됩니다.</p>
-      <p><code>Unity 6</code> <code>C#</code> <code>WebGL</code></p>
+      <hr/>
+      <p><b>핵심 요소</b></p>
+      <p>
+        <code>2D &amp; 3D MINIGAMES</code>
+        <code>FIRST-PERSON MAZE</code>
+        <code>CANYON FLIGHT</code>
+        <code>BEAT-SYNCED TRANSITIONS</code>
+      </p>
+      <p><b>Tech</b></p>
+      <p>
+        <img src="https://img.shields.io/badge/Unity_6-16C7D9?style=flat-square&logo=unity&logoColor=08111F" alt="Unity 6" />
+        <img src="https://img.shields.io/badge/C%23-7C5CFF?style=flat-square&logo=csharp&logoColor=white" alt="C Sharp" />
+        <img src="https://img.shields.io/badge/WebGL-1689E8?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+      </p>
       <p>
         <a href="https://26igemoimjam.github.io/endless/"><b>브라우저에서 플레이</b></a>
         · <a href="https://youtu.be/hACkBwryoqg?si=xkI9vY0sL39r0Yqa">플레이 영상</a>
         · <a href="https://github.com/26IgemoimJAM/endless">팀 저장소</a>
       </p>
+      <sub>👥 TEAM PROJECT &nbsp;·&nbsp; 🏆 국민대학교 2026 이게모임 동계 게임잼 대상 (Grand Prize)</sub>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## 🚀 Personal Project
+### 🚀 Personal Project
 
 <table>
   <tr>
@@ -153,23 +193,6 @@
     </td>
   </tr>
 </table>
-
-<br/>
-
-## 💼 Experience
-
-| 상태 | 내용 |
-|:--:|:--|
-| `READY` | 새로운 경험을 쌓으며 채워갈 공간입니다. |
-
-<br/>
-
-## 🏆 Awards & Certifications
-
-| 구분 | 내용 |
-|:--:|:--|
-| 🏆 **대상 (Grand Prize)** | **ENDLESS**<br/>국민대학교 2026 이게모임 동계 게임잼<br/>[플레이 영상](https://youtu.be/xBQ9yzLiGoY) · [GitHub 저장소](https://github.com/26IgemoimJAM/endless) |
-| 자격증 | 앞으로 취득할 자격을 기록할 공간입니다. |
 
 <br/>
 
