@@ -74,7 +74,7 @@
 
 **[브라우저에서 플레이](https://26igemoimjam.github.io/endless/)** · [플레이 영상](https://youtu.be/hACkBwryoqg?si=xkI9vY0sL39r0Yqa) · [팀 저장소](https://github.com/26IgemoimJAM/endless)
 
-<a href="https://26igemoimjam.github.io/endless/"><img src="https://raw.githubusercontent.com/26IgemoimJAM/endless/main/docs/gameplay-thumbnail.png" width="460" alt="ENDLESS 플레이 장면" /></a>
+<a href="https://26igemoimjam.github.io/endless/"><img src="https://raw.githubusercontent.com/26IgemoimJAM/endless/main/docs/gameplay-thumbnail.png" width="260" alt="ENDLESS 플레이 장면" /></a>
 
 **기획** 게임잼 주제인 ‘특이점’을 로딩이 완료되는 <strong>100%</strong>로 해석했습니다. 진행률이 99.9%, 99.99%로 올라갈수록 9가 늘어나는 연출로 <strong>‘특이점은 오지 않는다’</strong>를 표현했습니다.
 
@@ -96,6 +96,8 @@
 
 **둘만의 장소와 기록을 지도에 남기는 커플 아카이브**
 
+<img src="./assets/l-o-g-thumbnail.jpg" width="260" alt="지도와 추억 사진을 담은 L_O_G 콘셉트 썸네일" />
+
 함께한 장소에 날짜, 사진, 이야기를 남겨 두 사람이 같은 기록을 다시 찾아볼 수 있는 웹 애플리케이션입니다.
 
 **핵심 기능** 커플 연결, 추억 지도, 사진 보관, 실시간 채팅
@@ -111,6 +113,8 @@
 <img src="https://img.shields.io/badge/PIXEL_ACTION-IN_DEVELOPMENT-6D28D9?style=flat-square&labelColor=172033" alt="픽셀 액션 · 개발 중" />
 
 **얼어붙은 시계태엽 성채를 탐험하는 2D 픽셀 액션 게임**
+
+<img src="./assets/sentinel-of-echoes-thumbnail.png" width="260" alt="얼어붙은 시계태엽 성채를 담은 SENTINEL_OF_ECHOES 콘셉트 썸네일" />
 
 대시와 연속 공격으로 보스의 패턴을 공략하며, 성채에 남은 기억을 찾아갑니다.
 
